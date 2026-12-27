@@ -1,0 +1,16 @@
+{
+  "status": "exploratory_fixed_pilot",
+  "train_days": ["20170102", "20170103", "20170104"],
+  "eval_days": ["20170105", "20170109", "20170110"],
+  "default_seeds": [17],
+  "later_seeds": [17, 41, 83],
+  "default_label_percent": [5],
+  "later_label_percent": [5, 25, 100],
+  "window_tokens": 12,
+  "contiguous_mask_tokens": 3,
+  "hidden_width": 20,
+  "batch_size": 32,
+  "total_updates": 256,
+  "masked_updates": 128,
+  "learning_rate": 0.001
+}

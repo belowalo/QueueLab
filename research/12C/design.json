@@ -1,0 +1,27 @@
+{
+  "status": "six_date_development_comparison",
+  "instrument": "PEKAO",
+  "train_days": ["20170102", "20170103", "20170104"],
+  "eval_days": ["20170105", "20170109", "20170110"],
+  "seeds": [17, 41, 83],
+  "label_percent": [5, 25, 100],
+  "window_tokens": 12,
+  "temporal_conv": {
+    "width": 14,
+    "dilations": [1, 2, 4, 4],
+    "kernel_size": 2,
+    "total_updates": 256,
+    "batch_size": 32,
+    "learning_rate": 0.001
+  },
+  "linear_history": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000
+  },
+  "pilot_code_sha256": "1e962dfe4d5a159e84c20f926144816d499a7e9d9fcbddb59db0023b0d1ecf7a",
+  "encoder_code_sha256": "83bb88a380e9302245cccfe7be6f1b3cd0bce102376699677b75f4279cc83565",
+  "pilot_config_sha256": "6853d4a8332ef60ce58b3b948ad4015e485dc5a4c9b9b3c9387b17b07f054940",
+  "scratch_predictions_sha256": "641a7f3e7e9a5e587a95c36aa780f774dadcf20fcfe1dd65e50c1078bd400bd5",
+  "scratch_metrics_sha256": "9f6f39b483f744649c427e710514be69e7aeb2cc13a032889ba55ac22bbc4769"
+}
