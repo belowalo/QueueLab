@@ -2,9 +2,13 @@
 
 QueueLab investigates order-book liquidity and execution sensitivity to queue assumptions.
 
+[Open the interactive demo](https://belowalo.github.io/QueueLab-demo/)
+
 ## Contents
 
 `src/queuelab/` contains Python modules for ingestion, order-book reconstruction, replay, pilot work, and Warsaw book and target construction.
+
+`research/` contains research scripts and configurations.
 
 `demo/Warsaw-five-fictional/` contains five synthetic browser studies. Open `index.html` with local JavaScript enabled. `walkthrough.html` is readable without JavaScript.
 
