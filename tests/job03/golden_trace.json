@@ -1,0 +1,657 @@
+{
+  "decision": {
+    "symbol": "BTCUSDT",
+    "day": "2024-01-01",
+    "t_us": 0,
+    "side": "buy",
+    "epoch": 1,
+    "input_end_us": -1,
+    "batch": 1,
+    "age_us": 1,
+    "size": 1,
+    "bid_px": 100,
+    "ask_px": 102,
+    "mid2": 202,
+    "eligible": true,
+    "reason": ""
+  },
+  "books": [
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 1,
+      "local_us": -1,
+      "exchange_min_us": -1,
+      "exchange_max_us": -1,
+      "row_first": 1,
+      "row_last": 1,
+      "bids": [
+        [
+          100,
+          10
+        ]
+      ],
+      "asks": [
+        [
+          102,
+          10
+        ]
+      ],
+      "changes": [],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 2,
+      "local_us": 100000,
+      "exchange_min_us": 100000,
+      "exchange_max_us": 100000,
+      "row_first": 2,
+      "row_last": 2,
+      "bids": [
+        [
+          100,
+          10
+        ]
+      ],
+      "asks": [
+        [
+          102,
+          10
+        ]
+      ],
+      "changes": [],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 3,
+      "local_us": 200000,
+      "exchange_min_us": 200000,
+      "exchange_max_us": 200000,
+      "row_first": 3,
+      "row_last": 3,
+      "bids": [
+        [
+          100,
+          18
+        ]
+      ],
+      "asks": [
+        [
+          102,
+          10
+        ]
+      ],
+      "changes": [
+        [
+          "bid",
+          100,
+          18
+        ]
+      ],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 4,
+      "local_us": 300000,
+      "exchange_min_us": 300000,
+      "exchange_max_us": 300000,
+      "row_first": 4,
+      "row_last": 4,
+      "bids": [
+        [
+          100,
+          10
+        ]
+      ],
+      "asks": [
+        [
+          102,
+          10
+        ]
+      ],
+      "changes": [
+        [
+          "bid",
+          100,
+          10
+        ]
+      ],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 5,
+      "local_us": 400000,
+      "exchange_min_us": 400000,
+      "exchange_max_us": 400000,
+      "row_first": 5,
+      "row_last": 5,
+      "bids": [
+        [
+          100,
+          5
+        ]
+      ],
+      "asks": [
+        [
+          102,
+          10
+        ]
+      ],
+      "changes": [
+        [
+          "bid",
+          100,
+          5
+        ]
+      ],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 6,
+      "local_us": 500000,
+      "exchange_min_us": 500000,
+      "exchange_max_us": 500000,
+      "row_first": 6,
+      "row_last": 6,
+      "bids": [
+        [
+          100,
+          5
+        ]
+      ],
+      "asks": [
+        [
+          104,
+          10
+        ]
+      ],
+      "changes": [
+        [
+          "ask",
+          102,
+          0
+        ],
+        [
+          "ask",
+          104,
+          10
+        ]
+      ],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 7,
+      "local_us": 600000,
+      "exchange_min_us": 600000,
+      "exchange_max_us": 600000,
+      "row_first": 7,
+      "row_last": 7,
+      "bids": [
+        [
+          100,
+          5
+        ]
+      ],
+      "asks": [
+        [
+          104,
+          10
+        ]
+      ],
+      "changes": [],
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "epoch": 1,
+      "batch": 8,
+      "local_us": 1600000,
+      "exchange_min_us": 1600000,
+      "exchange_max_us": 1600000,
+      "row_first": 8,
+      "row_last": 8,
+      "bids": [
+        [
+          100,
+          5
+        ]
+      ],
+      "asks": [
+        [
+          104,
+          10
+        ]
+      ],
+      "changes": [],
+      "valid": true,
+      "reason": ""
+    }
+  ],
+  "trades": [
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "row": 1,
+      "exchange_us": 400000,
+      "local_us": 400000,
+      "trade_id": "1",
+      "side": "sell",
+      "px": 100,
+      "qty": 5
+    }
+  ],
+  "options": {
+    "horizon_s": 0.4
+  },
+  "outcomes": [
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "t_us": 0,
+      "side": "buy",
+      "epoch": 1,
+      "input_end_us": -1,
+      "batch": 1,
+      "age_us": 1,
+      "size": 1,
+      "bid_px": 100,
+      "ask_px": 102,
+      "mid2": 202,
+      "eligible": true,
+      "reason": "",
+      "action": "join",
+      "rule": "front",
+      "arrival_us": 100000,
+      "expiry_us": 500000,
+      "fill_qty": 1,
+      "sweep_qty": 0,
+      "vwap": 100,
+      "fee_bp": 1,
+      "cost_bp": "-9899/101",
+      "markout_bp": "20000/101",
+      "censor_reason": "",
+      "label_ready_us": 1600000,
+      "trace": [
+        {
+          "event": "arrival",
+          "local_us": 100000,
+          "batch": 2,
+          "requested_us": 100000
+        },
+        {
+          "event": "join",
+          "local_us": 100000,
+          "batch": 2,
+          "px": 100,
+          "ahead": 10
+        },
+        {
+          "event": "transition",
+          "local_us": 200000,
+          "previous_batch": 2,
+          "batch": 3,
+          "px": 100,
+          "q": 10,
+          "q_next": 18,
+          "T": 0,
+          "ahead": 10,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 8
+        },
+        {
+          "event": "transition",
+          "local_us": 300000,
+          "previous_batch": 3,
+          "batch": 4,
+          "px": 100,
+          "q": 18,
+          "q_next": 10,
+          "T": 0,
+          "ahead": 2,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 8,
+          "A": 0
+        },
+        {
+          "event": "transition",
+          "local_us": 400000,
+          "previous_batch": 4,
+          "batch": 5,
+          "px": 100,
+          "q": 10,
+          "q_next": 5,
+          "T": 5,
+          "ahead": 0,
+          "remaining": 0,
+          "fill": 1,
+          "M": 5,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        }
+      ]
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "t_us": 0,
+      "side": "buy",
+      "epoch": 1,
+      "input_end_us": -1,
+      "batch": 1,
+      "age_us": 1,
+      "size": 1,
+      "bid_px": 100,
+      "ask_px": 102,
+      "mid2": 202,
+      "eligible": true,
+      "reason": "",
+      "action": "join",
+      "rule": "proportional",
+      "arrival_us": 100000,
+      "expiry_us": 500000,
+      "fill_qty": 0,
+      "sweep_qty": 1,
+      "vwap": 104,
+      "fee_bp": 1,
+      "cost_bp": "30101/101",
+      "markout_bp": "-20000/101",
+      "censor_reason": "",
+      "label_ready_us": 1600000,
+      "trace": [
+        {
+          "event": "arrival",
+          "local_us": 100000,
+          "batch": 2,
+          "requested_us": 100000
+        },
+        {
+          "event": "join",
+          "local_us": 100000,
+          "batch": 2,
+          "px": 100,
+          "ahead": 10
+        },
+        {
+          "event": "transition",
+          "local_us": 200000,
+          "previous_batch": 2,
+          "batch": 3,
+          "px": 100,
+          "q": 10,
+          "q_next": 18,
+          "T": 0,
+          "ahead": 10,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 8
+        },
+        {
+          "event": "transition",
+          "local_us": 300000,
+          "previous_batch": 3,
+          "batch": 4,
+          "px": 100,
+          "q": 18,
+          "q_next": 10,
+          "T": 0,
+          "ahead": "50/9",
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 8,
+          "A": 0
+        },
+        {
+          "event": "transition",
+          "local_us": 400000,
+          "previous_batch": 4,
+          "batch": 5,
+          "px": 100,
+          "q": 10,
+          "q_next": 5,
+          "T": 5,
+          "ahead": "5/9",
+          "remaining": 1,
+          "fill": 0,
+          "M": 5,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "transition",
+          "local_us": 500000,
+          "previous_batch": 5,
+          "batch": 6,
+          "px": 100,
+          "q": 5,
+          "q_next": 5,
+          "T": 0,
+          "ahead": "5/9",
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "cancel_requested",
+          "local_us": 500000,
+          "batch": 6,
+          "requested_us": 500000,
+          "effective_target_us": 600000,
+          "reason": "expiry"
+        },
+        {
+          "event": "transition",
+          "local_us": 600000,
+          "previous_batch": 6,
+          "batch": 7,
+          "px": 100,
+          "q": 5,
+          "q_next": 5,
+          "T": 0,
+          "ahead": "5/9",
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "sweep",
+          "local_us": 600000,
+          "batch": 7,
+          "px": 104,
+          "qty": 1,
+          "reason": "expiry"
+        }
+      ]
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2024-01-01",
+      "t_us": 0,
+      "side": "buy",
+      "epoch": 1,
+      "input_end_us": -1,
+      "batch": 1,
+      "age_us": 1,
+      "size": 1,
+      "bid_px": 100,
+      "ask_px": 102,
+      "mid2": 202,
+      "eligible": true,
+      "reason": "",
+      "action": "join",
+      "rule": "back",
+      "arrival_us": 100000,
+      "expiry_us": 500000,
+      "fill_qty": 0,
+      "sweep_qty": 1,
+      "vwap": 104,
+      "fee_bp": 1,
+      "cost_bp": "30101/101",
+      "markout_bp": "-20000/101",
+      "censor_reason": "",
+      "label_ready_us": 1600000,
+      "trace": [
+        {
+          "event": "arrival",
+          "local_us": 100000,
+          "batch": 2,
+          "requested_us": 100000
+        },
+        {
+          "event": "join",
+          "local_us": 100000,
+          "batch": 2,
+          "px": 100,
+          "ahead": 10
+        },
+        {
+          "event": "transition",
+          "local_us": 200000,
+          "previous_batch": 2,
+          "batch": 3,
+          "px": 100,
+          "q": 10,
+          "q_next": 18,
+          "T": 0,
+          "ahead": 10,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 8
+        },
+        {
+          "event": "transition",
+          "local_us": 300000,
+          "previous_batch": 3,
+          "batch": 4,
+          "px": 100,
+          "q": 18,
+          "q_next": 10,
+          "T": 0,
+          "ahead": 10,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 8,
+          "A": 0
+        },
+        {
+          "event": "transition",
+          "local_us": 400000,
+          "previous_batch": 4,
+          "batch": 5,
+          "px": 100,
+          "q": 10,
+          "q_next": 5,
+          "T": 5,
+          "ahead": 5,
+          "remaining": 1,
+          "fill": 0,
+          "M": 5,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "transition",
+          "local_us": 500000,
+          "previous_batch": 5,
+          "batch": 6,
+          "px": 100,
+          "q": 5,
+          "q_next": 5,
+          "T": 0,
+          "ahead": 5,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "cancel_requested",
+          "local_us": 500000,
+          "batch": 6,
+          "requested_us": 500000,
+          "effective_target_us": 600000,
+          "reason": "expiry"
+        },
+        {
+          "event": "transition",
+          "local_us": 600000,
+          "previous_batch": 6,
+          "batch": 7,
+          "px": 100,
+          "q": 5,
+          "q_next": 5,
+          "T": 0,
+          "ahead": 5,
+          "remaining": 1,
+          "fill": 0,
+          "M": 0,
+          "U": 0,
+          "C": 0,
+          "A": 0
+        },
+        {
+          "event": "sweep",
+          "local_us": 600000,
+          "batch": 7,
+          "px": 104,
+          "qty": 1,
+          "reason": "expiry"
+        }
+      ]
+    }
+  ]
+}

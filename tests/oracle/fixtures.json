@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "rules": [
+    "front",
+    "proportional",
+    "back"
+  ],
+  "spells": [
+    {
+      "id": "golden",
+      "side": "buy",
+      "size": 1,
+      "q": 10,
+      "steps": [
+        [
+          18,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "integer_fills": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ahead": [
+        "0",
+        "5/9",
+        "5"
+      ],
+      "fills": [
+        1,
+        0,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        0,
+        4,
+        4
+      ],
+      "D": 1
+    },
+    {
+      "id": "partial_buy",
+      "side": "buy",
+      "size": 2,
+      "q": 4,
+      "steps": [
+        [
+          8,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "integer_fills": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "ahead": [
+        "0",
+        "0",
+        "1"
+      ],
+      "fills": [
+        2,
+        1,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        0,
+        2,
+        4
+      ],
+      "D": 1
+    },
+    {
+      "id": "partial_sell",
+      "side": "sell",
+      "size": 2,
+      "q": 4,
+      "steps": [
+        [
+          8,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "integer_fills": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "ahead": [
+        "0",
+        "0",
+        "1"
+      ],
+      "fills": [
+        2,
+        1,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        0,
+        2,
+        4
+      ],
+      "D": 1
+    }
+  ],
+  "controls": [
+    {
+      "id": "no_cancel_zero",
+      "inputs": [
+        4,
+        2,
+        2,
+        4,
+        2
+      ],
+      "totals": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "out": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "all_cancel_no_fill",
+      "inputs": [
+        4,
+        0,
+        0,
+        2,
+        2
+      ],
+      "totals": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "out": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "excess_not_paid_twice",
+      "inputs": [
+        4,
+        2,
+        7,
+        3,
+        3
+      ],
+      "totals": [
+        4,
+        3,
+        0,
+        2
+      ],
+      "out": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "unchanged_level_with_trade",
+      "inputs": [
+        5,
+        5,
+        3,
+        2,
+        2
+      ],
+      "totals": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "out": [
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "mode": "prints_first",
+      "fills": [
+        0,
+        0,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        4,
+        4,
+        4
+      ],
+      "D": 0
+    },
+    {
+      "mode": "depth_first",
+      "fills": [
+        1,
+        0,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        0,
+        4,
+        4
+      ],
+      "D": 1
+    }
+  ],
+  "through": [
+    {
+      "mode": "fill",
+      "fills": [
+        2,
+        2,
+        2
+      ],
+      "cross": 2,
+      "join": [
+        0,
+        0,
+        0
+      ],
+      "D": 0
+    },
+    {
+      "mode": "sweep",
+      "fills": [
+        0,
+        0,
+        0
+      ],
+      "cross": 2,
+      "join": [
+        4,
+        4,
+        4
+      ],
+      "D": 0
+    }
+  ],
+  "censored": [
+    "missing_sweep_level",
+    "epoch_reset",
+    "end_of_file"
+  ],
+  "labels": [
+    [
+      2,
+      [
+        0,
+        2,
+        4
+      ],
+      1
+    ],
+    [
+      2,
+      [
+        "39/20",
+        2,
+        4
+      ],
+      0
+    ],
+    [
+      2,
+      [
+        0,
+        2,
+        "41/20"
+      ],
+      0
+    ],
+    [
+      2,
+      [
+        2,
+        2,
+        2
+      ],
+      0
+    ],
+    [
+      2,
+      [
+        0,
+        null,
+        4
+      ],
+      null
+    ]
+  ],
+  "pilot": {
+    "scheduled": [
+      51840,
+      25920
+    ],
+    "at_touch": [
+      19,
+      22
+    ],
+    "unmatched": 11,
+    "survival": [
+      3,
+      5
+    ],
+    "base": [
+      "A",
+      "B",
+      "C"
+    ],
+    "shifted": [
+      "A",
+      "D"
+    ],
+    "retention": [
+      1,
+      3
+    ]
+  },
+  "sentinel": {
+    "t_s": 40,
+    "last_allowed_s": 39,
+    "mutate_s": [
+      40,
+      41
+    ],
+    "baseline": [
+      9999,
+      10001
+    ],
+    "mutated": [
+      9998,
+      10002
+    ]
+  }
+}
