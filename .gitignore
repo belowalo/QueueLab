@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local QueueLab datasets and generated artifacts
+__pycache__/
+*.pyc
+.venv/
+.env*
+private/
+*.h5
+*.csv
+*.zip
+*.parquet
+*.sqlite*
+*.pem
+*.npy
+*.npz
+*.pkl
+*.hdf5
+*.db
+*.key
+*.log
+.idea/
+.vscode/
+.DS_Store

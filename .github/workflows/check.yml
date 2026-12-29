@@ -1,0 +1,20 @@
+name: Offline replay and fictional studies
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -B -m unittest -v
+      - run: python -B lab.py --check
+      - run: python -B study5.py
+      - run: python -B replay.py
+      - run: python -B paired.py
