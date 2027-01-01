@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+Added an offline fictional transfer bench with matched-size controls, 100 paired worlds, numeric uncertainty intervals, optional model regeneration and standard-library summary tests.
+
 ## 1.0.0
 
 First offline teaching edition. All runnable examples use fictional inputs.

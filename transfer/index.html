@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueueLab | Transfer bench</title>
+<style>
+body{background:#101e23;color:#f3f2e9;font:17px/1.5 system-ui;max-width:880px;margin:4% auto;padding:0 5%}
+a,small{color:#84e7ce}h1{font-size:clamp(32px,5vw,55px);line-height:1.06;letter-spacing:-.04em}
+section{background:#193137;border-radius:18px;padding:4%;margin:18px 0}
+select{font:inherit;background:#11262a;color:white;border:1px solid #84e7ce;border-radius:8px;padding:9px;max-width:100%}
+.track{position:relative;background:#0d2329;height:22px;margin:10px 0 4px;border-radius:5px}
+.track:before{content:"";position:absolute;left:50%;height:100%;background:white;width:1px}
+i,b{position:absolute;background:#84e7ce;top:9px;height:4px}b{top:4px;width:4px;height:14px;background:#ffbc73}
+.scale{display:flex;justify-content:space-between;color:#aac9cd}article{margin:22px 0;font-variant-numeric:tabular-nums}
+</style>
+<main><a href="../index.html">← QueueLab</a> / FICTIONAL TRANSFER
+<h1>When do extra sources help?</h1>
+<p>Compare one source with a mixture of four on the same fifth target. Keep the training size fixed first, then allow four times as many rows.</p>
+<section><label for="regime">Source relationship </label><select id="regime"><option>Aligned</option><option>Diversity</option><option>Adverse</option></select>
+<div aria-live="polite"><p id="explain"></p><h2>Paired Brier differences</h2>
+<p>Right of zero favors the second model. Orange marks the mean and mint spans its 95% interval. Each chart uses its own symmetric scale.</p>
+<div id="chart"></div><small>MEAN BRIER · LOWER IS BETTER</small><p id="scores"></p></div></section>
+<h2>What changes between runs?</h2>
+<p>Two independent standard normal features drive a binary event via logistic probabilities. The target slopes are (2, 0). Aligned sources share them. Diversity assigns (2, 2) to the single source and (2, −2/3) to each peer. Adverse flips the first slope for all three peers.</p>
+<p>Single uses 100 observations per date for 48 dates. Matched samples 25 per source without replacement, rotating the extra side to preserve 50 per side daily. Full uses all 19,200 rows. All three logistic fits use training-only scaling, C = 1 and total weight 4,800. Each sees the same 60 target dates after fitting.</p>
+<p>Intervals use paired Student t differences across 100 independent worlds, seeds 36000–36099. Each world reuses random inputs across scenarios. These descriptive intervals measure simulation variation under the chosen assumptions. The nine intervals have no multiplicity adjustment. Tiny contrasts can depend on the optimizer tolerance. Matched and full differ in sample composition as well as size, so a small change cannot establish a benefit from extra rows alone. Independent observations omit actual market dynamics. The exercise cannot establish transfer on real stocks.</p>
+<a href="worlds.csv">Fictional CSV</a> · <a href="../README.md">Reproduce</a></main>
+<script src="results.js"></script><script>
+const menu=document.querySelector('#regime');
+const names=['Single','Matched','Full'];
+function draw(){
+ const data=worlds[menu.value];
+ document.querySelector('#explain').textContent=[
+ 'All sources share the target relationship. The matched interval includes zero.',
+ 'The mixture weakens a misleading association with the second feature.',
+ 'Three sources reverse the useful signal. Pooling increases error.'
+ ][menu.selectedIndex];
+ document.querySelector('#scores').textContent=data.scores.map((v,i)=>names[i]+' '+v.toFixed(7)).join(' · ');
+ document.querySelector('#chart').innerHTML=data.effects.map(([m,l,h],i)=>{
+ const limit=Math.max(Math.abs(l),Math.abs(h))*1.1;
+ const pos=x=>50+50*x/limit;
+ const f=x=>x.toFixed(8);
+ return `<article>${['Single − matched','Single − full','Matched − full'][i]}<br>${f(m)} [${f(l)}, ${f(h)}]
+ <div aria-hidden="true" class="track"><i style="left:${pos(l)}%;width:${pos(h)-pos(l)}%"></i><b style="left:calc(${pos(m)}% - 2px)"></b></div>
+ <div class="scale"><span>${f(-limit)}</span><span>0</span><span>+${f(limit)}</span></div></article>`;
+ }).join('');
+}
+menu.onchange=draw;
+draw();
+</script></html>

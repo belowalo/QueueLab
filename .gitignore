@@ -244,3 +244,4 @@ private/
 .idea/
 .vscode/
 .DS_Store
+!/transfer/worlds.csv
